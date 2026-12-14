@@ -6,9 +6,7 @@ description: How to set up the PhoenixAI Anywhere MCP Server and connect an AI c
 
 # PhoenixAI Anywhere MCP Server
 
-import VersionTip from '../_assets/commonMarkdown/_added_in_version.mdx';
-
-<VersionTip feature_name="MCP Server" version="2.2.0" />
+<AddedInVersion version="2.2.0" />
 
 This guide is for the people who run PhoenixAI Anywhere and want to connect an AI client to it:
 a platform administrator who operates PhoenixAI clusters through the Anywhere Console, or a data
